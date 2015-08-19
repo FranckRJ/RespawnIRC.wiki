@@ -1,0 +1,1 @@
+Comment passer de Qt 5.5 à Qt 4.8.
