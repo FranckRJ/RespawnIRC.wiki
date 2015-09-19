@@ -1,2 +1,2 @@
-[Créer un thème](https://github.com/LEpigeon888/RespawnIRC/wiki/Cr%C3%A9er-un-th%C3%A8me)
+[Créer un thème](https://github.com/LEpigeon888/RespawnIRC/wiki/Cr%C3%A9er-un-th%C3%A8me)  
 [Comment passer de Qt 5.5 à Qt 4.8.](https://github.com/LEpigeon888/RespawnIRC/wiki/Passer-de-Qt-5-%C3%A0-Qt-4.8)
