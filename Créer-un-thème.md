@@ -59,4 +59,4 @@ L'image ci-dessus est obtenue en utilisant la feuille de style suivante :
         border: 2px solid cyan;
     }
 
-Pour tout aide concernant les feuilles de style avec Qt, veuillez consulter la page suivante : [http://doc.qt.io/qt-5/stylesheet-examples.html](http://doc.qt.io/qt-5/stylesheet-examples.html).
+Pour tout aide concernant les feuilles de style avec Qt, veuillez consulter la page suivante: [http://doc.qt.io/qt-5/stylesheet-examples.html](http://doc.qt.io/qt-5/stylesheet-examples.html).
