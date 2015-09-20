@@ -93,4 +93,4 @@ La huitième ligne représente la couleur des liens.
 La neuvième ligne représente la couleur des balises «spoil».  
 La dixième ligne représente la couleur des bordures d'une citation.  
 
-Information importante: si le fichier comporte moins de 10 lignes il ne se chargera pas et les valeurs par défaut seront utilisé.
+Information importante: si le fichier comporte moins de 10 lignes il ne se chargera pas et les valeurs par défaut seront utilisées.
