@@ -39,7 +39,7 @@ L'image ci-dessus est obtenue en utilisant la feuille de style suivante:
         background: purple;
     }
     
-    QStackedWidget
+    QSplitter::handle
     {
         background: green;
     }
@@ -78,6 +78,9 @@ Quant au fichier `maintheme.cfg` il devra contenir celui-ci:
     green
     dimgrey
     blue
+    blue
+    black
+    grey
 
 La première ligne représente le code pour le bouton de citation.  
 La seconde ligne représente le code pour le bouton d'ajout à la liste des ignorés.  
@@ -85,4 +88,9 @@ La troisième ligne représente le code pour le bouton d'édition de message.
 La quatrième ligne représente la couleur d'une date correspondant à un message non-édité.  
 La cinquième ligne représente la couleur d'une date correspondant à un message édité.  
 La sixième ligne représente la couleur par défaut d'un pseudo.  
-La septième ligne représente la couleur du pseudo de l'utilisateur.
+La septième ligne représente la couleur du pseudo de l'utilisateur.  
+La huitième ligne représente la couleur des liens.  
+La neuvième ligne représente la couleur des balises «spoil».  
+La dixième ligne représente la couleur des bordures d'une citation.  
+
+Information importante: si le fichier comporte moins de 10 lignes il ne se chargera pas et les valeurs par défaut seront utilisé.
