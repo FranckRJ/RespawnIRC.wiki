@@ -66,7 +66,7 @@ L'image ci-dessus est obtenue en utilisant la feuille de style suivante:
 		border: 2px solid cyan;
 	}
 
-Veuillez consulter les pages suivantes pour plus d'aide concernant les feuilles de style avec Qt: [http://doc.qt.io/qt-5/stylesheet-syntax.html](http://doc.qt.io/qt-5/stylesheet-syntax.html), [http://doc.qt.io/qt-5/stylesheet-examples.html](http://doc.qt.io/qt-5/stylesheet-examples.html).
+Veuillez consulter les pages suivantes pour plus d'aide concernant les feuilles de style avec Qt: [http://doc.qt.io/qt-5/stylesheet-syntax.html](http://doc.qt.io/qt-5/stylesheet-syntax.html),[http://doc.qt.io/qt-5/stylesheet-reference.html](http://doc.qt.io/qt-5/stylesheet-reference.html), [http://doc.qt.io/qt-5/stylesheet-examples.html](http://doc.qt.io/qt-5/stylesheet-examples.html).
 
 ![](http://image.noelshack.com/fichiers/2015/38/1442690431-theme-mise-en-forme.png)
 
