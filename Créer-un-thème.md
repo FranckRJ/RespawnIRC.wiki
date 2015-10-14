@@ -1,75 +1,80 @@
-Dans le dossier "theme" vous pourrez retrouver le fichier `maintheme.css` qui contient la feuille de style pour la fenêtre principale.
+Pour créer un thème, il vous faudra créer un sous-dossier dans le dossier "theme" portant le nom de votre thème. Dans ce dossier vous devrez créer 3 fichier `style.css`, `model.txt` et `modelInfo.cfg`.  
 
-![](http://image.noelshack.com/fichiers/2015/38/1442684000-respawnirc-themes.png)
+Le fichier `style.css` contient la feuille de style utilisée pour le programme, les fichiers `model.txt` et `modelInfo.cfg` contiennent la mise en forme des messages.
+
+![](http://image.noelshack.com/fichiers/2015/42/1444828217-respawnirc-themes-2.png)
 
 L'image ci-dessus est obtenue en utilisant la feuille de style suivante:
 
-    QMainWindow
-    {
-        background: black;
-    }
-    
-    QMenuBar
-    {
-        background: orange;
-    }
-    
-    QTextEdit
-    {
-        background: pink;
-    }
-    
-    QLineEdit
-    {
-        background: pink;
-    }
-    
-    QTextBrowser
-    {
-        background: blue;
-    }
-    
-    QPushButton
-    {
-        background: red;
-    }
-    
-    QListView
-    {
-        background: purple;
-    }
-    
-    QSplitter::handle
-    {
-        background: green;
-    }
-    
-    QScrollBar
-    {
-        background: magenta;
-    }
-    
-    QTabBar:tab
-    {
-        background: yellow;
-    }
-    
-    QTabWidget::pane
-    {
-        border: 2px solid cyan;
-    }
+	QMainWindow
+	{
+		background: black;
+	}
 
-Pour tout aide concernant les feuilles de style avec Qt, veuillez consulter la page suivante: [http://doc.qt.io/qt-5/stylesheet-examples.html](http://doc.qt.io/qt-5/stylesheet-examples.html).
+	QMenuBar
+	{
+		background: orange;
+	}
 
-Vous pouvez aussi changer la mise en forme des messages, pour ce faire il faudra modifier les fichiers `maintheme.txt` et `maintheme.cfg`.
+	QTextEdit
+	{
+		background: pink;
+	}
+
+	QLineEdit
+	{
+		background: pink;
+	}
+
+	QTextBrowser
+	{
+		background: blue;
+	}
+
+	QPushButton
+	{
+		background: red;
+	}
+
+	QPushButton#sendButton
+	{
+		background: brown;
+	}
+
+	QListView
+	{
+		background: purple;
+	}
+
+	QSplitter:handle
+	{
+		background: green;
+	}
+
+	QScrollBar
+	{
+		background: magenta;
+	}
+
+	QTabBar:tab
+	{
+		background: yellow;
+	}
+
+	QTabWidget:pane
+	{
+		border: 2px solid cyan;
+	}
+
+Veuillez consulter la page suivante pour plus d'aide concernant les feuilles de style avec Qt: [http://doc.qt.io/qt-5/stylesheet-examples.html](http://doc.qt.io/qt-5/stylesheet-examples.html).
 
 ![](http://image.noelshack.com/fichiers/2015/38/1442690431-theme-mise-en-forme.png)
 
-Pour obtenir une mise en forme comme ci-dessus, le fichier `maintheme.txt` devra contenir ce code:
+Pour obtenir une mise en forme comme ci-dessus, le fichier `model.txt` devra contenir ce code:
 
     <table><tr><td><%BUTTON_QUOTE%><%BUTTON_BLACKLIST%><%BUTTON_EDIT%>[<a style="color: <%DATE_COLOR%>;text-decoration: none" href="http://www.jeuxvideo.com/<%PSEUDO_LOWER%>/forums/message/<%ID_MESSAGE%>"><%DATE_MESSAGE%></a>] &lt;<a href="http://www.jeuxvideo.com/profil/<%PSEUDO_LOWER%>?mode=infos"><span style="color: <%PSEUDO_COLOR%>;text-decoration: none"><%PSEUDO_PSEUDO%></span></a>&gt;</td><td><%MESSAGE_MESSAGE%></td></tr></table>
 
-Quant au fichier `maintheme.cfg` il devra contenir celui-ci:
+Quant au fichier `modelInfo.cfg` il devra contenir celui-ci:
 
     <a style="color: black;text-decoration: none" href="quote:<%ID_MESSAGE%>:[<%DATE_MESSAGE%>] <<%PSEUDO_PSEUDO%>>">[C]</a> 
     <a style="color: black;text-decoration: none" href="blacklist:<%PSEUDO_LOWER%>">[B]</a> 
