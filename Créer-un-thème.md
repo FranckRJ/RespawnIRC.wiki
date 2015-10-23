@@ -70,7 +70,7 @@ Veuillez consulter les pages suivantes pour plus d'aide concernant les feuilles 
 
 ![](http://image.noelshack.com/fichiers/2015/38/1442690431-theme-mise-en-forme.png)
 
-Pour obtenir une mise en forme comme ci-dessus, le fichier `model.txt` devra contenir ce code:
+Pour obtenir une mise en forme comme ci-dessus (celle par défaut), le fichier `model.txt` devra contenir ce code:
 
     <table><tr><td><%BUTTON_QUOTE%><%BUTTON_BLACKLIST%><%BUTTON_EDIT%>[<a style="color: <%DATE_COLOR%>;text-decoration: none" href="http://www.jeuxvideo.com/<%PSEUDO_LOWER%>/forums/message/<%ID_MESSAGE%>"><%DATE_MESSAGE%></a>] &lt;<a href="http://www.jeuxvideo.com/profil/<%PSEUDO_LOWER%>?mode=infos"><span style="color: <%PSEUDO_COLOR%>;text-decoration: none"><%PSEUDO_PSEUDO%></span></a>&gt;</td><td><%MESSAGE_MESSAGE%></td></tr></table>
 
@@ -86,6 +86,7 @@ Quant au fichier `modelInfo.cfg` il devra contenir celui-ci:
     blue
     black
     grey
+    red
 
 La première ligne représente le code pour le bouton de citation.  
 La seconde ligne représente le code pour le bouton d'ajout à la liste des ignorés.  
@@ -97,5 +98,6 @@ La septième ligne représente la couleur du pseudo de l'utilisateur.
 La huitième ligne représente la couleur des liens.  
 La neuvième ligne représente la couleur des balises «spoil».  
 La dixième ligne représente la couleur des bordures d'une citation.  
+La onzième ligne représente la couleur du soulignement des fautes.
 
-Information importante: si le fichier comporte moins de 10 lignes il ne se chargera pas et les valeurs par défaut seront utilisées.
+Information importante: si le fichier comporte moins de 10 lignes, les lignes manquantes seront remplacées par les valeurs par défaut.
