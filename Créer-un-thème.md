@@ -100,4 +100,4 @@ La neuvième ligne représente la couleur des balises «spoil».
 La dixième ligne représente la couleur des bordures d'une citation.  
 La onzième ligne représente la couleur du soulignement des fautes.
 
-Information importante: si le fichier comporte moins de 10 lignes, les lignes manquantes seront remplacées par les valeurs par défaut.
+Information importante: si le fichier comporte moins de 10 lignes les lignes manquantes seront remplacées par les valeurs par défaut.
