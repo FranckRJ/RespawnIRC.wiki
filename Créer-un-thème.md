@@ -87,6 +87,9 @@ Quant au fichier `modelInfo.cfg` il devra contenir celui-ci:
     black
     grey
     red
+    #3a9d23
+    #db0f0f
+    darkorange
 
 La première ligne représente le code pour le bouton de citation.  
 La seconde ligne représente le code pour le bouton d'ajout à la liste des ignorés.  
@@ -98,6 +101,9 @@ La septième ligne représente la couleur du pseudo de l'utilisateur.
 La huitième ligne représente la couleur des liens.  
 La neuvième ligne représente la couleur des balises «spoil».  
 La dixième ligne représente la couleur des bordures d'une citation.  
-La onzième ligne représente la couleur du soulignement des fautes.
+La onzième ligne représente la couleur du soulignement des fautes.  
+La douzième ligne représente la couleur du pseudo des modo.  
+La treizième ligne représente la couleur du pseudo des admin.  
+La quatorzième ligne représente la couleur de la date des PEMT.
 
-Information importante: si le fichier comporte moins de 10 lignes les lignes manquantes seront remplacées par les valeurs par défaut.
+Information importante: si le fichier comporte moins de 14 lignes les lignes manquantes seront remplacées par les valeurs par défaut.
