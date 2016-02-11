@@ -1,0 +1,1 @@
+Pour ajouter un raccourci, rendez vous dans le fichier "ressources/shortcut.txt" et ajoutez une nouvelle ligne comme suit :"motDeBase nouveauMot" (avec un espace entre les deux) ou "motDeBase" est le mot à remplacer et "nouveauMot" est le mot qui le remplace.
