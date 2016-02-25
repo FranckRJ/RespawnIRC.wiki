@@ -5,7 +5,7 @@ Pour ajouter des cookies manuellement il vous suffit de récupérer le contenu (
 # Firefox
 
 Sous firefox, faites un clique droit sur une page de JVC et dans le menu contextuel cliquez sur "Informations sur la page", une fois la fenêtre ouverte, allez dans l'onglet "Sécurité" et cliquez sur "Voir les cookies".  
-Cherchez dans la colonne de droite les cookies nommés "dlrowolleh" et "coniunctio" (tout en ayant "jeuxvideo.com" comme site dans la colonne de gauche) et copiez leur contenu (flouté sur l'image ci-dessous) que vous trouverez dans l'encadré situé en bas de la fenêtre dans les champs correspondant de RespawnIRC.
+Cherchez dans la colonne de droite les cookies nommés "dlrowolleh" et "coniunctio" (tout en ayant "jeuxvideo.com" comme site dans la colonne de gauche) et copiez leur contenu (que vous trouverez dans l'encadré situé en bas de la fenêtre, flouté sur l'image d'exemple ci-dessous) dans les champs correspondant de RespawnIRC.
 
 ![Clique droit](http://image.noelshack.com/fichiers/2016/08/1456418390-cookieinfosurage.png)
 ![Fenêtre](http://image.noelshack.com/fichiers/2016/08/1456418390-cookiefenetre.png)
