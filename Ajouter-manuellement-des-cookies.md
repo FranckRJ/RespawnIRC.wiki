@@ -16,3 +16,7 @@ Sous chrome, tapez "chrome://settings/cookies" dans votre barre d'URL, une fenê
 
 ![URL](http://image.noelshack.com/fichiers/2016/08/1456418923-chromecookieurlpng.png)
 ![Cherche](http://image.noelshack.com/fichiers/2016/08/1456418923-chromecookiecherche.png)
+
+# Internet Explorer
+
+Vous feriez mieux de changer de navigateur.
