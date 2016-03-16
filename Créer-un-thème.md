@@ -74,6 +74,8 @@ Pour obtenir une mise en forme comme ci-dessus (celle par défaut), le fichier `
 
     <table><tr><td><%BUTTON_QUOTE%><%BUTTON_BLACKLIST%><%BUTTON_EDIT%>[<a style="color: <%DATE_COLOR%>;text-decoration: none" href="http://www.jeuxvideo.com/<%PSEUDO_LOWER%>/forums/message/<%ID_MESSAGE%>"><%DATE_MESSAGE%></a>] &lt;<a href="http://www.jeuxvideo.com/profil/<%PSEUDO_LOWER%>?mode=infos"><span style="color: <%PSEUDO_COLOR%>;text-decoration: none"><%PSEUDO_PSEUDO%></span></a>&gt;</td><td><%MESSAGE_MESSAGE%></td></tr></table>
 
+Veuillez consulter la page suivante pour plus d'aide concernant les propriété HTML et CSS supportées par Qt : http://doc.qt.io/qt-5/richtext-html-subset.html
+
 Quant au fichier `modelInfo.cfg` il devra contenir celui-ci:
 
     <a style="color: black;text-decoration: none" href="quote:<%ID_MESSAGE%>:[<%DATE_MESSAGE%>] <<%PSEUDO_PSEUDO%>>">[C]</a> 
