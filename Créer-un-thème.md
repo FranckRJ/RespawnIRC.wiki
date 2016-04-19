@@ -16,6 +16,11 @@ L'image ci-dessus est obtenue en utilisant la feuille de style suivante:
 		background: orange;
 	}
 
+	QMenuBar::item
+	{
+		background: white;
+	}
+
 	QTextEdit
 	{
 		background: pink;
@@ -31,7 +36,8 @@ L'image ci-dessus est obtenue en utilisant la feuille de style suivante:
 		background: blue;
 	}
 
-	QPushButton
+	QPushButton#boldButton, QPushButton#italicButton, QPushButton#underlineButton, QPushButton#strikeButton, 
+	QPushButton#ulistButton, QPushButton#olistButton, QPushButton#quoteButton, QPushButton#codeButton, QPushButton#spoilButton
 	{
 		background: red;
 	}
@@ -46,7 +52,7 @@ L'image ci-dessus est obtenue en utilisant la feuille de style suivante:
 		background: purple;
 	}
 
-	QSplitter:handle
+	QSplitter::handle
 	{
 		background: green;
 	}
@@ -56,12 +62,12 @@ L'image ci-dessus est obtenue en utilisant la feuille de style suivante:
 		background: magenta;
 	}
 
-	QTabBar:tab
+	QTabBar::tab
 	{
 		background: yellow;
 	}
 
-	QTabWidget:pane
+	QTabWidget::pane
 	{
 		border: 2px solid cyan;
 	}
@@ -73,6 +79,18 @@ Veuillez consulter les pages suivantes pour plus d'aide concernant les feuilles 
 Pour obtenir une mise en forme comme ci-dessus (celle par défaut), le fichier `model.txt` devra contenir ce code:
 
     <table><tr><td><%BUTTON_QUOTE%><%BUTTON_BLACKLIST%><%BUTTON_EDIT%>[<a style="color: <%DATE_COLOR%>;text-decoration: none" href="http://www.jeuxvideo.com/<%PSEUDO_LOWER%>/forums/message/<%ID_MESSAGE%>"><%DATE_MESSAGE%></a>] &lt;<a href="http://www.jeuxvideo.com/profil/<%PSEUDO_LOWER%>?mode=infos"><span style="color: <%PSEUDO_COLOR%>;text-decoration: none"><%PSEUDO_PSEUDO%></span></a>&gt;</td><td><%MESSAGE_MESSAGE%></td></tr></table>
+
+`<%BUTTON_QUOTE%>` sera remplacé par le code du bouton de citation.  
+`<%BUTTON_EDIT%>` sera remplacé par le code du bouton d'édition.  
+`<%BUTTON_BLACKLIST%>` sera remplacé par le code du bouton pour ignorer.  
+`<%DATE_COLOR%>` sera remplacé par la couleur de la date.  
+`<%PSEUDO_LOWER%>` sera remplacé par le pseudo de l'auteur en minuscule.  
+`<%ID_MESSAGE%>` sera remplacé par l'ID du message.  
+`<%DATE_MESSAGE%>` sera remplacé par l'heure sous forme HH:MM:SS.  
+`<%DATE_STRING%>` sera remplacé par la date complète.  
+`<%PSEUDO_COLOR%>` sera remplacé par la couleur du pseudo de l'auteur.  
+`<%PSEUDO_PSEUDO%>` sera remplacé par le pseudo de l'auteur (avec les majuscules s'il y en a).  
+`<%MESSAGE_MESSAGE%>` sera remplacé par le contenu du message.
 
 Veuillez consulter la page suivante pour plus d'aide concernant les propriétés HTML et CSS supportées par Qt : [http://doc.qt.io/qt-5/richtext-html-subset.html](http://doc.qt.io/qt-5/richtext-html-subset.html).
 
@@ -92,6 +110,8 @@ Quant au fichier `modelInfo.cfg` il devra contenir celui-ci:
     #3a9d23
     #db0f0f
     darkorange
+    rgba(100, 100, 100, 0.25)
+    black
 
 La première ligne représente le code pour le bouton de citation.  
 La seconde ligne représente le code pour le bouton d'ajout à la liste des ignorés.  
@@ -106,6 +126,8 @@ La dixième ligne représente la couleur des bordures d'une citation.
 La onzième ligne représente la couleur du soulignement des fautes.  
 La douzième ligne représente la couleur du pseudo des modo.  
 La treizième ligne représente la couleur du pseudo des admin.  
-La quatorzième ligne représente la couleur de la date des PEMT.
+La quatorzième ligne représente la couleur de la date des PEMT.  
+La quinzième ligne représente la couleur du fond des citations quand l'option "améliorer les citations" est activée.  
+La seizième ligne représente la couleur du texte des citations quand l'option "améliorer les citations" est activée.
 
-Information importante: si le fichier comporte moins de 14 lignes les lignes manquantes seront remplacées par les valeurs par défaut.
+Information importante: si le fichier comporte moins de 16 lignes les lignes manquantes seront remplacées par les valeurs par défaut.
