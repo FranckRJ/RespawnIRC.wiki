@@ -1,4 +1,4 @@
-Pour ajouter un raccourci, rendez vous dans le fichier `ressources/shortcut.txt` (s'il n'existe pas vous n'avez qu'à le créer) et ajoutez une nouvelle ligne comme suit :
+Pour ajouter un raccourci, rendez vous dans le fichier `resources/shortcut.txt` (s'il n'existe pas vous n'avez qu'à le créer) et ajoutez une nouvelle ligne comme suit :
 
     motDeBase nouveauMot
 
