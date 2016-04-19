@@ -1,6 +1,11 @@
+## Qt 5.5.1 ou inférieur
+
+Pour compiler avec une version de Qt 5 inférieur à 5.6 vous devrez remplacer `webenginewidgets` par `webkitwidgets` dans le fichier `respawnIrc.pro`.  
+Vous devrez aussi supprimer les fichiers `connectWindow.cpp` et `connectWindow.hpp`, puis supprimer le `.old` à la fin du nom des fichiers `connectWindow.cpp.old` et `connectWindow.hpp.old`.
+
 ## Qt 5.3.2 ou inférieur
 
-Pour compiler avec une version de Qt 5 inférieur à 5.4, vous devrez supprimer toutes les occurrences de `QRegularExpression::OptimizeOnFirstUsageOption`, elles se trouvent dans les fichiers `respawnIrc.cpp`, `parsingTool.cpp` et `showTopicMessages.cpp`.
+Pour compiler avec une version de Qt 5 inférieur à 5.4 vous devrez supprimer toutes les occurrences de `QRegularExpression::OptimizeOnFirstUsageOption`, elles se trouvent dans les fichiers `respawnIrc.cpp`, `parsingTool.cpp` et `showTopicMessages.cpp`.
 
 Pour faire cela simplement, vous pouvez utiliser vim et appliquer ces commandes aux fichiers concernés :
 
