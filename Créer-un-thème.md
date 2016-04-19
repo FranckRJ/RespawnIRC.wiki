@@ -1,4 +1,4 @@
-Pour créer un thème, il vous faudra créer un sous-dossier dans le dossier "theme" portant le nom de votre thème. Dans ce dossier vous devrez créer 3 fichier `style.css`, `model.txt` et `modelInfo.cfg`.  
+Pour créer un thème, il vous faudra créer un sous-dossier dans le dossier `themes` portant le nom de votre thème. Dans ce dossier vous devrez créer 3 fichier `style.css`, `model.txt` et `modelInfo.cfg`.  
 
 Le fichier `style.css` contient la feuille de style utilisée pour le programme, les fichiers `model.txt` et `modelInfo.cfg` contiennent la mise en forme des messages.
 
