@@ -78,10 +78,11 @@ Veuillez consulter les pages suivantes pour plus d'aide concernant les feuilles 
 
 Pour obtenir une mise en forme comme ci-dessus (celle par défaut), le fichier `model.txt` devra contenir ce code:
 
-    <table><tr><td><%BUTTON_QUOTE%><%BUTTON_BLACKLIST%><%BUTTON_EDIT%>[<a style="color: <%DATE_COLOR%>;text-decoration: none" href="http://www.jeuxvideo.com/<%PSEUDO_LOWER%>/forums/message/<%ID_MESSAGE%>"><%DATE_MESSAGE%></a>] &lt;<a href="http://www.jeuxvideo.com/profil/<%PSEUDO_LOWER%>?mode=infos"><span style="color: <%PSEUDO_COLOR%>;text-decoration: none"><%PSEUDO_PSEUDO%></span></a>&gt;</td><td><%MESSAGE_MESSAGE%></td></tr></table>
+    <table><tr><td><%BUTTON_QUOTE%><%BUTTON_BLACKLIST%><%BUTTON_EDIT%><%BUTTON_DELETE%>[<a style="color: <%DATE_COLOR%>;text-decoration: none" href="http://www.jeuxvideo.com/<%PSEUDO_LOWER%>/forums/message/<%ID_MESSAGE%>"><%DATE_MESSAGE%></a>] &lt;<a href="http://www.jeuxvideo.com/profil/<%PSEUDO_LOWER%>?mode=infos"><span style="color: <%PSEUDO_COLOR%>;text-decoration: none"><%PSEUDO_PSEUDO%></span></a>&gt;</td><td><%MESSAGE_MESSAGE%></td></tr></table>
 
 `<%BUTTON_QUOTE%>` sera remplacé par le code du bouton de citation.  
 `<%BUTTON_EDIT%>` sera remplacé par le code du bouton d'édition.  
+`<%BUTTON_DELETE%>` sera remplacé par le code du bouton de suppression.  
 `<%BUTTON_BLACKLIST%>` sera remplacé par le code du bouton pour ignorer.  
 `<%DATE_COLOR%>` sera remplacé par la couleur de la date.  
 `<%PSEUDO_LOWER%>` sera remplacé par le pseudo de l'auteur en minuscule.  
@@ -112,6 +113,7 @@ Quant au fichier `modelInfo.cfg` il devra contenir celui-ci:
     darkorange
     rgba(100, 100, 100, 0.25)
     black
+    <a style="color: black;text-decoration: none" href="delete:<%ID_MESSAGE%>">[S]</a> 
 
 La première ligne représente le code pour le bouton de citation.  
 La seconde ligne représente le code pour le bouton d'ajout à la liste des ignorés.  
@@ -128,6 +130,7 @@ La douzième ligne représente la couleur du pseudo des modo.
 La treizième ligne représente la couleur du pseudo des admin.  
 La quatorzième ligne représente la couleur de la date des PEMT.  
 La quinzième ligne représente la couleur du fond des citations quand l'option "améliorer les citations" est activée.  
-La seizième ligne représente la couleur du texte des citations quand l'option "améliorer les citations" est activée.
+La seizième ligne représente la couleur du texte des citations quand l'option "améliorer les citations" est activée.  
+La dix-septième ligne représente le code pour le bouton de suppression.
 
-Information importante: si le fichier comporte moins de 16 lignes les lignes manquantes seront remplacées par les valeurs par défaut.
+Information importante: si le fichier comporte moins de 17 lignes les lignes manquantes seront remplacées par les valeurs par défaut.
