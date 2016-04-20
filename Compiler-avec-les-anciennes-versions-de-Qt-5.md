@@ -1,3 +1,5 @@
+Quelque soit votre version de Qt 5, si vous compilez avec un autre compilateur que MSVC (ou peut-être même si vous utilisez MSVC) vous devrez retirer la ligne `QMAKE_LFLAGS += /NODEFAULTLIB:LIBCMT.lib` du fichier `respawnIrc.pro`.
+
 ## Qt 5.5.1 ou inférieur
 
 Pour compiler avec une version de Qt 5 inférieur à 5.6 vous devrez remplacer `webenginewidgets` par `webkitwidgets` dans le fichier `respawnIrc.pro`.  
