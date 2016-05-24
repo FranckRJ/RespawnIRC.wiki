@@ -114,6 +114,7 @@ Quant au fichier `modelInfo.cfg` il devra contenir celui-ci:
     rgba(100, 100, 100, 0.25)
     black
     <a style="color: black;text-decoration: none" href="delete:<%ID_MESSAGE%>">[S]</a> 
+    green
 
 La première ligne représente le code pour le bouton de citation.  
 La seconde ligne représente le code pour le bouton d'ajout à la liste des ignorés.  
@@ -131,6 +132,7 @@ La treizième ligne représente la couleur du pseudo des admin.
 La quatorzième ligne représente la couleur de la date des PEMT.  
 La quinzième ligne représente la couleur du fond des citations quand l'option "améliorer les citations" est activée.  
 La seizième ligne représente la couleur du texte des citations quand l'option "améliorer les citations" est activée.  
-La dix-septième ligne représente le code pour le bouton de suppression.
+La dix-septième ligne représente le code pour le bouton de suppression.  
+La dix-huitième ligne représente la couleur du message lors de l'édition.
 
-Information importante: si le fichier comporte moins de 17 lignes les lignes manquantes seront remplacées par les valeurs par défaut.
+Information importante: si le fichier comporte moins de 18 lignes les lignes manquantes seront remplacées par les valeurs par défaut.
