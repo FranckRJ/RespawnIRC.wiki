@@ -3,7 +3,7 @@ Quelque soit votre version de Qt 5, si vous compilez avec un autre compilateur q
 ## Qt 5.5.1 ou inférieur
 
 Pour compiler avec une version de Qt 5 inférieur à 5.6 vous devrez remplacer `webenginewidgets` par `webkitwidgets` dans le fichier `respawnIrc.pro`.  
-Vous devrez aussi supprimer les fichiers `connectWindow.cpp` et `connectWindow.hpp`, puis supprimer le `.old` à la fin du nom des fichiers `connectWindow.cpp.old` et `connectWindow.hpp.old`.
+Vous devrez aussi supprimer les fichiers `connectWindow.cpp`, `connectWindow.hpp`, `webNavigator.cpp` et `webNavigator.hpp`, puis supprimer le `.old` à la fin du nom des fichiers `connectWindow.cpp.old`, `connectWindow.hpp.old`, `webNavigator.cpp.old` et `webNavigator.hpp.old`.
 
 ## Qt 5.3.2 ou inférieur
 
