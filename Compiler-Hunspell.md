@@ -20,6 +20,8 @@ Il y a deux types d'installations, soit vous avez compilé Hunspell et donc vous
 Pour ce faire, vous n'avez qu'à créer un dossier nommé `hunspell` à la racine du projet (à côté du dossier `respawnIrc`, `resources`, `themes`, etc...) dans lequel vous créez un dossier nommé `lib` où vous placerez le fichier de la librairie (votre `libhunspell.lib` ou `libhunspell.a`) ainsi qu'un dossier `include` dans lequel vous mettrez les includes d'Hunspell (le dossier `hunspell/src/hunspell`). Pour être plus précis, en partant de la racine du projet, vous devrez trouver le fichier `hunspell.hxx` à cet endroit : `hunspell/include/hunspell/hunspell.hxx`.  
 Une fois ceci fait, vous pourrez compiler RespawnIRC, mais vous ne pourrez pas l'utiliser, pour ce faire il vous faudra ajouter le fichier de lien dynamique d'Hunspell (`libhunspell.dll` ou `libhunspell.so`) dans le même dossier que celui de l'exécutable compilé.
 
+ATTENTION : selon votre compilateur vous devrez peut-être remplacer le `-llibhunspell` du fichier `respawnIrc/respawnIrc.pro` par `-lhunspell`.
+
 ## Installation depuis une version téléchargée dans les dépôts
 
 Il vous suffit de modifier les trois dernières lignes du fichier `respawnIrc/respawnIrc.pro`, à savoir : 
