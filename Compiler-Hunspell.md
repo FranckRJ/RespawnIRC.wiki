@@ -9,7 +9,7 @@ Une fois cela fait, rendez-vous dans le dossier `Release_dll/libhunspell` (se tr
 
 ## Linux (TODO)
 
-À faire. Vérifiez bien qu'Hunspell n'est pas disponible dans vos dépôts, s'il est disponible, passez directement à la partie installation.
+À faire. Vérifiez bien qu'Hunspell n'est pas disponible dans vos dépôts (paquet libhunspell-dev), s'il est disponible, passez directement à la partie installation.
 
 # Installation d'Hunspell pour RespawnIRC
 
@@ -22,10 +22,12 @@ Une fois ceci fait, vous pourrez compiler RespawnIRC, mais vous ne pourrez pas l
 
 ## Installation depuis une version téléchargée dans les dépôts (TODO)
 
-À faire. Mais normalement il vous suffit de modifier les trois dernières lignes du fichier `respawnIrc/respawnIrc.pro`, à savoir : 
+Il vous suffit de modifier les trois dernières lignes du fichier `respawnIrc/respawnIrc.pro`, à savoir : 
 
     unix|win32: LIBS += -L$$PWD/../hunspell/lib/ -llibhunspell
     INCLUDEPATH += $$PWD/../hunspell/include
     DEPENDPATH += $$PWD/../hunspell/include
 
-Vous devrez les modifier en les remplacant par la manière classique d'inclure une librairie sous linux (vous devrez sans doute supprimer la dernière ligne).
+Et de les remplacer par ça : 
+
+    unix|win32: LIBS += -lhunspell
