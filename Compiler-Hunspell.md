@@ -33,3 +33,5 @@ Il vous suffit de modifier les trois dernières lignes du fichier `respawnIrc/re
 Et de les remplacer par ça : 
 
     unix|win32: LIBS += -lhunspell
+
+ATTENTION : selon votre compilateur vous devrez peut-être remplacer le `-lhunspell` par `-llibhunspell`.
