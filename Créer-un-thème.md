@@ -116,23 +116,23 @@ Quant au fichier `modelInfo.cfg` il devra contenir celui-ci:
     <a style="color: black;text-decoration: none" href="delete:<%ID_MESSAGE%>">[S]</a> 
     green
 
-La première ligne représente le code pour le bouton de citation.  
-La seconde ligne représente le code pour le bouton d'ajout à la liste des ignorés.  
-La troisième ligne représente le code pour le bouton d'édition de message.  
-La quatrième ligne représente la couleur d'une date correspondant à un message non-édité.  
-La cinquième ligne représente la couleur d'une date correspondant à un message édité.  
-La sixième ligne représente la couleur par défaut d'un pseudo.  
-La septième ligne représente la couleur du pseudo de l'utilisateur.  
-La huitième ligne représente la couleur des liens.  
-La neuvième ligne représente la couleur des balises «spoil».  
-La dixième ligne représente la couleur des bordures d'une citation.  
-La onzième ligne représente la couleur du soulignement des fautes.  
-La douzième ligne représente la couleur du pseudo des modo.  
-La treizième ligne représente la couleur du pseudo des admin.  
-La quatorzième ligne représente la couleur de la date des PEMT.  
-La quinzième ligne représente la couleur du fond des citations quand l'option "améliorer les citations" est activée.  
-La seizième ligne représente la couleur du texte des citations quand l'option "améliorer les citations" est activée.  
-La dix-septième ligne représente le code pour le bouton de suppression.  
-La dix-huitième ligne représente la couleur du message lors de l'édition.
+La 1re ligne représente le code pour le bouton de citation.  
+La 2de ligne représente le code pour le bouton d'ajout à la liste des ignorés.  
+La 3e ligne représente le code pour le bouton d'édition de message.  
+La 4e ligne représente la couleur d'une date correspondant à un message non-édité.  
+La 5e ligne représente la couleur d'une date correspondant à un message édité.  
+La 6e ligne représente la couleur par défaut d'un pseudo.  
+La 7e ligne représente la couleur du pseudo de l'utilisateur.  
+La 8e ligne représente la couleur des liens.  
+La 9e ligne représente la couleur des balises «spoil».  
+La 10e ligne représente la couleur des bordures d'une citation.  
+La 11e ligne représente la couleur du soulignement des fautes.  
+La 12e ligne représente la couleur du pseudo des modo.  
+La 13e ligne représente la couleur du pseudo des admin.  
+La 14e ligne représente la couleur de la date des PEMT.  
+La 15e ligne représente la couleur du fond des citations quand l'option "améliorer les citations" est activée.  
+La 16e ligne représente la couleur du texte des citations quand l'option "améliorer les citations" est activée.  
+La 17e ligne représente le code pour le bouton de suppression.  
+La 18e ligne représente la couleur du message lors de l'édition.
 
 Information importante: si le fichier comporte moins de 18 lignes les lignes manquantes seront remplacées par les valeurs par défaut.
