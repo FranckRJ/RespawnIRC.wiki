@@ -2,6 +2,8 @@ Pour créer un thème, il vous faudra créer un sous-dossier dans le dossier `th
 
 Le fichier `style.css` contient la feuille de style utilisée pour le programme, les fichiers `model.txt` et `modelInfo.cfg` contiennent la mise en forme des messages.
 
+# Style
+
 ![](http://image.noelshack.com/fichiers/2015/42/1444828217-respawnirc-themes-2.png)
 
 L'image ci-dessus est obtenue en utilisant la feuille de style suivante :
@@ -74,7 +76,11 @@ L'image ci-dessus est obtenue en utilisant la feuille de style suivante :
 
 Veuillez consulter les pages suivantes pour plus d'aide concernant les feuilles de style avec Qt: [http://doc.qt.io/qt-5/stylesheet-syntax.html](http://doc.qt.io/qt-5/stylesheet-syntax.html), [http://doc.qt.io/qt-5/stylesheet-reference.html](http://doc.qt.io/qt-5/stylesheet-reference.html), [http://doc.qt.io/qt-5/stylesheet-examples.html](http://doc.qt.io/qt-5/stylesheet-examples.html).
 
+# Modèle
+
 ![](http://image.noelshack.com/fichiers/2015/38/1442690431-theme-mise-en-forme.png)
+
+## model.txt
 
 Pour obtenir une mise en forme comme ci-dessus (celle par défaut), le fichier `model.txt` devra contenir ce code :
 
@@ -94,6 +100,8 @@ Pour obtenir une mise en forme comme ci-dessus (celle par défaut), le fichier `
 `<%MESSAGE_MESSAGE%>` sera remplacé par le contenu du message.
 
 Veuillez consulter la page suivante pour plus d'aide concernant les propriétés HTML et CSS supportées par Qt : [http://doc.qt.io/qt-5/richtext-html-subset.html](http://doc.qt.io/qt-5/richtext-html-subset.html).
+
+## modelInfo.cfg
 
 Quant au fichier `modelInfo.cfg` il devra contenir celui-ci:
 
@@ -136,3 +144,12 @@ La 17e ligne représente le code pour le bouton de suppression.
 La 18e ligne représente la couleur du message lors de l'édition.
 
 Information importante: si le fichier comporte moins de 18 lignes les lignes manquantes seront remplacées par les valeurs par défaut.
+
+# Polices personnalisées
+
+Pour ajouter une police personnalisée qui pourra être chargée par le programme, il vous suffit de créer un dossier nommé `fonts` dans le dossier de votre thème puis d'y glisser les fichiers contenants les polices qui vous intéressent.
+
+# Images personnalisées
+
+Pour ajouter des images personnalisées dans le QTextBrowser (l'endroit où sont affichés les messages du topic) il vous suffira de créer un dossier nommé `img` dans lequel vous mettrez vos images. Il est très fortement conseillé de créer un sous-dossier portant le nom de votre thème dans lequel vous glisserez vos images.  
+Exemple, si votre thème s'appelle « bonjour » et que vous souhaitez ajouter l'image « salut.png » quelque part, vous devrez placer « salut.png » à cet endroit par rapport au dossier racine de RespawnIRC : `themes/bonjour/img/bonjour/salut.png`. Si vous voulez ajouter cette image, vous n'aurez plus qu'à utiliser cette balise : `<img src="bonjour/salut.png">`.
