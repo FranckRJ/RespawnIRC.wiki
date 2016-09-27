@@ -23,12 +23,12 @@ L'image ci-dessus est obtenue en utilisant la feuille de style suivante :
 		background: white;
 	}
 
-	QTextEdit
+	QTextEdit#sendMessageText
 	{
 		background: pink;
 	}
 
-	QLineEdit
+	QLineEdit#sendMessageLine
 	{
 		background: pink;
 	}
@@ -69,7 +69,7 @@ L'image ci-dessus est obtenue en utilisant la feuille de style suivante :
 		background: yellow;
 	}
 
-	QTabWidget::pane
+	QTabWidget#tabListForTopics::pane
 	{
 		border: 2px solid cyan;
 	}
@@ -84,7 +84,7 @@ Veuillez consulter les pages suivantes pour plus d'aide concernant les feuilles 
 
 Pour obtenir une mise en forme comme ci-dessus (celle par défaut), le fichier `model.txt` devra contenir ce code :
 
-    <table><tr><td><%BUTTON_QUOTE%><%BUTTON_BLACKLIST%><%BUTTON_EDIT%><%BUTTON_DELETE%>[<a style="color: <%DATE_COLOR%>;text-decoration: none" href="http://www.jeuxvideo.com/<%PSEUDO_LOWER%>/forums/message/<%ID_MESSAGE%>"><%DATE_MESSAGE%></a>] &lt;<a href="http://www.jeuxvideo.com/profil/<%PSEUDO_LOWER%>?mode=infos"><span style="color: <%PSEUDO_COLOR%>;text-decoration: none"><%PSEUDO_PSEUDO%></span></a>&gt;</td><td><%MESSAGE_MESSAGE%></td></tr></table>
+    <table><tr><td><%BUTTON_QUOTE%><%BUTTON_BLACKLIST%><%BUTTON_EDIT%><%BUTTON_DELETE%>[<a style="color: <%DATE_COLOR%>;text-decoration: none" href="http://www.jeuxvideo.com/<%PSEUDO_LOWER%>/forums/message/<%ID_MESSAGE%>"><%DATE_MESSAGE%></a>] &lt;<a href="http://www.jeuxvideo.com/profil/<%PSEUDO_LOWER%>?mode=infos"><span style="color: <%PSEUDO_COLOR%>;text-decoration: none"><%PSEUDO_PSEUDO%></span></a>&gt;</td><td><%MESSAGE_MESSAGE%><%SIGNATURE_MODEL%></td></tr></table>
 
 `<%BUTTON_QUOTE%>` sera remplacé par le code du bouton de citation.  
 `<%BUTTON_EDIT%>` sera remplacé par le code du bouton d'édition.  
@@ -97,7 +97,9 @@ Pour obtenir une mise en forme comme ci-dessus (celle par défaut), le fichier `
 `<%DATE_STRING%>` sera remplacé par la date complète.  
 `<%PSEUDO_COLOR%>` sera remplacé par la couleur du pseudo de l'auteur.  
 `<%PSEUDO_PSEUDO%>` sera remplacé par le pseudo de l'auteur (avec les majuscules s'il y en a).  
-`<%MESSAGE_MESSAGE%>` sera remplacé par le contenu du message.
+`<%MESSAGE_MESSAGE%>` sera remplacé par le contenu du message.  
+`<%SIGNATURE_MODEL%>` sera remplacé par le modèle de la signature.  
+`<%AVATAR_MODEL%>` sera remplacé par le modèle de l'avatar.
 
 Veuillez consulter la page suivante pour plus d'aide concernant les propriétés HTML et CSS supportées par Qt : [http://doc.qt.io/qt-5/richtext-html-subset.html](http://doc.qt.io/qt-5/richtext-html-subset.html).
 
@@ -123,6 +125,9 @@ Quant au fichier `modelInfo.cfg` il devra contenir celui-ci:
     black
     <a style="color: black;text-decoration: none" href="delete:<%ID_MESSAGE%>">[S]</a> 
     green
+    <hr><span style="font-size: 1px;"><br></span><i><%SIGNATURE_SIGNATURE%></i>
+    <i><%MESSAGE_TO_UPDATE%></i>
+    <img width=60 height=60 src="<%AVATAR_LINK%>">
 
 La 1re ligne représente le code pour le bouton de citation.  
 La 2de ligne représente le code pour le bouton d'ajout à la liste des ignorés.  
@@ -132,7 +137,7 @@ La 5e ligne représente la couleur d'une date correspondant à un message édit�
 La 6e ligne représente la couleur par défaut d'un pseudo.  
 La 7e ligne représente la couleur du pseudo de l'utilisateur.  
 La 8e ligne représente la couleur des liens.  
-La 9e ligne représente la couleur des balises «spoil».  
+La 9e ligne représente la couleur des balises « spoil ».  
 La 10e ligne représente la couleur des bordures d'une citation.  
 La 11e ligne représente la couleur du soulignement des fautes.  
 La 12e ligne représente la couleur du pseudo des modo.  
@@ -141,7 +146,10 @@ La 14e ligne représente la couleur de la date des PEMT.
 La 15e ligne représente la couleur du fond des citations quand l'option "améliorer les citations" est activée.  
 La 16e ligne représente la couleur du texte des citations quand l'option "améliorer les citations" est activée.  
 La 17e ligne représente le code pour le bouton de suppression.  
-La 18e ligne représente la couleur du message lors de l'édition.
+La 18e ligne représente la couleur du message lors de l'édition.  
+La 19e ligne représente le code pour la signature, où `<%SIGNATURE_SIGNATURE%>` sera remplacé par le contenu de la signature.  
+La 20e ligne représente la manière dont sera modifié le message avec le type d'édition à « Ajout avec modification de l'ancien message », où `<%MESSAGE_TO_UPDATE%>` sera remplacé par l'ancien message.  
+La 21e ligne représente le code pour l'avatar, où `<%AVATAR_LINK%>` sera remplacé par le lien de l'avatar.
 
 Information importante: si le fichier comporte moins de 18 lignes les lignes manquantes seront remplacées par les valeurs par défaut.
 
