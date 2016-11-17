@@ -20,4 +20,4 @@ Sous chrome, tapez "chrome://settings/cookies" dans votre barre d'URL, une fenê
 
 # Internet Explorer
 
-Vous feriez mieux de changer de navigateur. 
+Vous feriez mieux de changer de navigateur.
