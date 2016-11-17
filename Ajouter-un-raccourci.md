@@ -19,7 +19,7 @@ Vous pouvez ajouter un code personnalisé pour les stickers, par exemple si vous
 
     :sticker_noel: [[sticker:p/1kkp]]
 
-## Images noelshack
+## Images noelshack 
 
 De même que pour les stickers, vous pouvez ajouter un code personnalisé pour les images noelshack, par exemple si vous souhaitez utiliser le code `:image_hap:` pour l'image `http://image.noelshack.com/fichiers/2016/40/1475917921-18.gif` vous devrez avoir cette ligne dans votre fichier de raccourcis : 
 
