@@ -3,4 +3,4 @@
 [Modifier les options cachées.](https://github.com/LEpigeon888/RespawnIRC/wiki/Modifier-les-options-cach%C3%A9es)  
 [Ajouter un raccourci.](https://github.com/LEpigeon888/RespawnIRC/wiki/Ajouter-un-raccourci)  
 [Compiler avec les anciennes versions de Qt 5.](https://github.com/LEpigeon888/RespawnIRC/wiki/Compiler-avec-les-anciennes-versions-de-Qt-5)  
-[Compiler Hunspell.](https://github.com/LEpigeon888/RespawnIRC/wiki/Compiler-Hunspell)
+[Compiler Hunspell.](https://github.com/LEpigeon888/RespawnIRC/wiki/Compiler-Hunspell) 
