@@ -34,4 +34,4 @@ Et de les remplacer par ça :
 
     unix|win32: LIBS += -lhunspell
 
-ATTENTION : selon votre compilateur vous devrez peut-être remplacer le `-lhunspell` par `-llibhunspell`.
+ATTENTION : selon votre compilateur vous devrez peut-être remplacer le `-lhunspell` par `-llibhunspell`. 
