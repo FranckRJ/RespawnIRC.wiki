@@ -2,4 +2,4 @@ Pour afficher les options cachées dans la fenêtre des préférences, vous devr
 
     expertMode=true
 
-Si le fichier `config.ini` n'existe pas, lancez puis fermez RespawnIRC, le logiciel devrait créer le fichier automatiquement lors de sa fermeture, sinon modifiez simplement une des options. 
+Si le fichier `config.ini` n'existe pas, lancez puis fermez RespawnIRC, le logiciel devrait créer le fichier automatiquement lors de sa fermeture, sinon modifiez simplement une des options.
