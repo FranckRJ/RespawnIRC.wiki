@@ -160,4 +160,4 @@ Pour ajouter une police personnalisée qui pourra être chargée par le programm
 # Images personnalisées
 
 Pour ajouter des images personnalisées dans le QTextBrowser (l'endroit où sont affichés les messages du topic) il vous suffira de créer un dossier nommé `img` dans lequel vous mettrez vos images. Il est très fortement conseillé de créer un sous-dossier portant le nom de votre thème dans lequel vous glisserez vos images.  
-Exemple, si votre thème s'appelle « bonjour » et que vous souhaitez ajouter l'image « salut.png » quelque part, vous devrez placer « salut.png » à cet endroit par rapport au dossier racine de RespawnIRC : `themes/bonjour/img/bonjour/salut.png`. Si vous voulez ajouter cette image, vous n'aurez plus qu'à utiliser cette balise : `<img src="bonjour/salut.png">`.
+Exemple, si votre thème s'appelle « bonjour » et que vous souhaitez ajouter l'image « salut.png » quelque part, vous devrez placer « salut.png » à cet endroit par rapport au dossier racine de RespawnIRC : `themes/bonjour/img/bonjour/salut.png`. Si vous voulez ajouter cette image, vous n'aurez plus qu'à utiliser cette balise : `<img src="bonjour/salut.png">`. 
