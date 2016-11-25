@@ -2,5 +2,5 @@
 [Créer un thème.](https://github.com/FranckRJ/RespawnIRC/wiki/Cr%C3%A9er-un-th%C3%A8me)  
 [Modifier les options cachées.](https://github.com/FranckRJ/RespawnIRC/wiki/Modifier-les-options-cach%C3%A9es)  
 [Ajouter un raccourci.](https://github.com/FranckRJ/RespawnIRC/wiki/Ajouter-un-raccourci)  
-[Compiler avec les anciennes versions de Qt 5.](https://github.com/FranckRJ/RespawnIRC/wiki/Compiler-avec-les-anciennes-versions-de-Qt-5)  
+[Compiler selon sa configuration.](https://github.com/FranckRJ/RespawnIRC/wiki/Compiler-selon-sa-configuration)  
 [Compiler Hunspell.](https://github.com/FranckRJ/RespawnIRC/wiki/Compiler-Hunspell)
