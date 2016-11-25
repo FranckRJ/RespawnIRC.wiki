@@ -1,0 +1,1 @@
+Veuillez vous référer à cette page : [Compiler selon sa configuration](https://github.com/FranckRJ/RespawnIRC/wiki/Compiler-selon-sa-configuration)
