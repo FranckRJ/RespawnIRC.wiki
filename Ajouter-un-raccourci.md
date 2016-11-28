@@ -11,6 +11,8 @@ Notez bien que chaque occurrence de `motDeBase` sera remplacée, que le mot soit
 
 Les remplacements se font un par un dans l'ordre dans lequel ils apparaissent dans le fichier, si vous remplacez donc « a » par « b » puis à la ligne suivante vous remplacez « b » par « c », toutes les occurrences de « a » seront remplacées par « c ». 
 
+**Information importante: après chaque changement du fichier `resources/shortcut.txt` vous devrez redémarrer le logiciel pour que les nouvelles règles soient prises en compte.**
+
 # Utilisations possibles
 
 ## Stickers
