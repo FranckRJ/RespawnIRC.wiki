@@ -1,6 +1,6 @@
 # Compilation d'Hunspell
 
-Pour compiler Hunspell vous pouvez suivre le guide officiel https://github.com/hunspell/hunspell/blob/master/README (ou https://github.com/hunspell/hunspell/blob/master/INSTALL) ou bien ce guide ci (qui expliquera en plus l'installation à faire pour RespawnIRC), sachez que si vous êtes sur linux les dépôts de votre distribution contiennent très probablement une version d'Hunspell déjà compilée, et si vous êtes sous windows vous pouvez télécharger une version d'Hunspell déjà compilée ici pour visual studio 2013 http://pijon.fr/RespawnIRC/dl/divers/hunspell.1.4.1.zip et donc passer directement à la partie installation.
+Pour compiler Hunspell vous pouvez suivre le guide officiel https://github.com/hunspell/hunspell/blob/master/README (ou https://github.com/hunspell/hunspell/blob/master/INSTALL) ou bien ce guide ci (qui expliquera en plus l'installation à faire pour RespawnIRC), sachez que si vous êtes sur linux les dépôts de votre distribution contiennent très probablement une version d'Hunspell déjà compilée, et si vous êtes sous windows vous pouvez télécharger une version d'Hunspell déjà compilée ici pour visual studio 2013 https://pijon.fr/RespawnIRC/dl/divers/hunspell.1.4.1.zip et donc passer directement à la partie installation.
 
 ## Windows - Visual Studio
 
