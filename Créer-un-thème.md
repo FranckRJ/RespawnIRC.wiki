@@ -128,6 +128,8 @@ Quant au fichier `modelInfo.cfg` il devra contenir celui-ci:
     <hr><span style="font-size: 1px;"><br></span><i><%SIGNATURE_SIGNATURE%></i>
     <i><%MESSAGE_TO_UPDATE%></i>
     <img width=60 height=60 src="<%AVATAR_LINK%>">
+    blue
+    #F2F2F2
 
 La 1re ligne représente le code pour le bouton de citation.  
 La 2de ligne représente le code pour le bouton d'ajout à la liste des ignorés.  
@@ -149,7 +151,9 @@ La 17e ligne représente le code pour le bouton de suppression.
 La 18e ligne représente la couleur du message lors de l'édition.  
 La 19e ligne représente le code pour la signature, où `<%SIGNATURE_SIGNATURE%>` sera remplacé par le contenu de la signature.  
 La 20e ligne représente la manière dont sera modifié le message avec le type d'édition à « Ajout avec modification de l'ancien message », où `<%MESSAGE_TO_UPDATE%>` sera remplacé par l'ancien message.  
-La 21e ligne représente le code pour l'avatar, où `<%AVATAR_LINK%>` sera remplacé par le lien de l'avatar.
+La 21e ligne représente le code pour l'avatar, où `<%AVATAR_LINK%>` sera remplacé par le lien de l'avatar.  
+La 22e ligne représente la couleur de la barre de progression de chargement de RespawnIRC Navigator.  
+La 23e ligne représente la couleur du fond des balises code quand l'option "améliorer l'affichage des balises code" est activée.
 
 Information importante: si le fichier comporte moins de 18 lignes les lignes manquantes seront remplacées par les valeurs par défaut.
 
