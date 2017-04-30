@@ -13,12 +13,12 @@ L'image ci-dessus est obtenue en utilisant la feuille de style suivante :
 		background: black;
 	}
 
-	QMenuBar
+	QMenuBar#mainWindowMenuBar
 	{
 		background: orange;
 	}
 
-	QMenuBar::item
+	QMenuBar#mainWindowMenuBar::item
 	{
 		background: white;
 	}
@@ -49,7 +49,7 @@ L'image ci-dessus est obtenue en utilisant la feuille de style suivante :
 		background: brown;
 	}
 
-	QListView
+	QListView#listOfTopics
 	{
 		background: purple;
 	}
