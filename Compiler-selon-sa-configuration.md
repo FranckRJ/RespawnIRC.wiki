@@ -1,4 +1,4 @@
-Quelque soit votre version de Qt 5, si vous compilez avec un autre compilateur que MSVC (ou peut-être même si vous utilisez MSVC) vous devrez retirer la ligne `QMAKE_LFLAGS += /NODEFAULTLIB:LIBCMT.lib` du fichier `respawnIrc.pro`.
+Quelque soit votre version de Qt 5, si vous utilisez MSVC (surtout MSVC2013) et que vous avez des erreurs lors de la compilation, vous devrez sans doute ajouter la ligne `QMAKE_LFLAGS += /NODEFAULTLIB:LIBCMT.lib` dans le fichier `respawnIrc.pro`.
 
 ## Qt 5.5.1 ou inférieur
 
