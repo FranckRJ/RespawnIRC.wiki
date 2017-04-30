@@ -1,4 +1,8 @@
-# Ajout
+# Édition des raccourcis
+
+Depuis RespawnIRC 3.0 un éditeur de raccourcis est présent dans le logiciel, pour y accéder cliquez sur "Configuration" puis "Gérer les raccourcis".
+
+## Éditer les raccourcis avant RespawnIRC 3.0
 
 Pour ajouter un raccourci, rendez vous dans le fichier `resources/shortcut.txt` (s'il n'existe pas vous n'avez qu'à le créer) et ajoutez une nouvelle ligne comme suit :
 
