@@ -127,7 +127,7 @@ Quant au fichier `modelInfo.cfg` il devra contenir celui-ci:
     green
     <hr><span style="font-size: 1px;"><br></span><i><%SIGNATURE_SIGNATURE%></i>
     <i><%MESSAGE_TO_UPDATE%></i>
-    <img width=60 height=60 src="<%AVATAR_LINK%>">
+    <img width=<%AVATAR_SIZE%> height=<%AVATAR_SIZE%> src="<%AVATAR_LINK%>">
     blue
     #F2F2F2
 
@@ -151,7 +151,7 @@ La 17e ligne représente le code pour le bouton de suppression.
 La 18e ligne représente la couleur du message lors de l'édition.  
 La 19e ligne représente le code pour la signature, où `<%SIGNATURE_SIGNATURE%>` sera remplacé par le contenu de la signature.  
 La 20e ligne représente la manière dont sera modifié le message avec le type d'édition à « Ajout avec modification de l'ancien message », où `<%MESSAGE_TO_UPDATE%>` sera remplacé par l'ancien message.  
-La 21e ligne représente le code pour l'avatar, où `<%AVATAR_LINK%>` sera remplacé par le lien de l'avatar.  
+La 21e ligne représente le code pour l'avatar, où `<%AVATAR_LINK%>` sera remplacé par le lien de l'avatar et `<%AVATAR_SIZE%>` par sa taille.  
 La 22e ligne représente la couleur de la barre de progression de chargement de RespawnIRC Navigator.  
 La 23e ligne représente la couleur du fond des balises code quand l'option "améliorer l'affichage des balises code" est activée.
 
@@ -163,5 +163,7 @@ Pour ajouter une police personnalisée qui pourra être chargée par le programm
 
 # Images personnalisées
 
-Pour ajouter des images personnalisées dans le QTextBrowser (l'endroit où sont affichés les messages du topic) il vous suffira de créer un dossier nommé `img` dans lequel vous mettrez vos images. Il est très fortement conseillé de créer un sous-dossier portant le nom de votre thème dans lequel vous glisserez vos images.  
+Pour ajouter des images personnalisées dans le QTextBrowser (l'endroit où sont affichés les messages du topic) il vous suffira de créer un dossier nommé `img` dans lequel vous mettrez vos images. ~~Il est très fortement conseillé de créer un sous-dossier portant le nom de votre thème dans lequel vous glisserez vos images.~~ *  
 Exemple, si votre thème s'appelle « bonjour » et que vous souhaitez ajouter l'image « salut.png » quelque part, vous devrez placer « salut.png » à cet endroit par rapport au dossier racine de RespawnIRC : `themes/bonjour/img/bonjour/salut.png`. Si vous voulez ajouter cette image, vous n'aurez plus qu'à utiliser cette balise : `<img src="bonjour/salut.png">`.
+
+_* ce n'est plus nécessaire depuis RespawnIRC 3.1_
