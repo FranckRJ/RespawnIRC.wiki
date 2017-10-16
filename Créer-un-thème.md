@@ -99,7 +99,8 @@ Pour obtenir une mise en forme comme ci-dessus (celle par défaut), le fichier `
 `<%PSEUDO_PSEUDO%>` sera remplacé par le pseudo de l'auteur (avec les majuscules s'il y en a).  
 `<%MESSAGE_MESSAGE%>` sera remplacé par le contenu du message.  
 `<%SIGNATURE_MODEL%>` sera remplacé par le modèle de la signature.  
-`<%AVATAR_MODEL%>` sera remplacé par le modèle de l'avatar.
+`<%AVATAR_MODEL%>` sera remplacé par le modèle de l'avatar.  
+`<%EDITDATE_MODEL%>` sera remplacé par le texte affiché pour les messages édités (uniquement à partir de RespawnIRC 3.1).
 
 Veuillez consulter la page suivante pour plus d'aide concernant les propriétés HTML et CSS supportées par Qt : [http://doc.qt.io/qt-5/richtext-html-subset.html](http://doc.qt.io/qt-5/richtext-html-subset.html).
 
@@ -130,6 +131,8 @@ Quant au fichier `modelInfo.cfg` il devra contenir celui-ci:
     <img width=<%AVATAR_SIZE%> height=<%AVATAR_SIZE%> src="<%AVATAR_LINK%>">
     blue
     #F2F2F2
+    (&eacute;dit&eacute; le <%EDITDATE_ALL%>)
+    darkgray
 
 La 1re ligne représente le code pour le bouton de citation.  
 La 2de ligne représente le code pour le bouton d'ajout à la liste des ignorés.  
@@ -153,9 +156,11 @@ La 19e ligne représente le code pour la signature, où `<%SIGNATURE_SIGNATURE%>
 La 20e ligne représente la manière dont sera modifié le message avec le type d'édition à « Ajout avec modification de l'ancien message », où `<%MESSAGE_TO_UPDATE%>` sera remplacé par l'ancien message.  
 La 21e ligne représente le code pour l'avatar, où `<%AVATAR_LINK%>` sera remplacé par le lien de l'avatar et `<%AVATAR_SIZE%>` par sa taille (`<%AVATAR_SIZE%>` n'est disponible qu'à partir de RespawnIRC 3.1).  
 La 22e ligne représente la couleur de la barre de progression de chargement de RespawnIRC Navigator.  
-La 23e ligne représente la couleur du fond des balises code quand l'option "améliorer l'affichage des balises code" est activée.
+La 23e ligne représente la couleur du fond des balises code quand l'option "améliorer l'affichage des balises code" est activée.  
+La 24e ligne représente le texte affiché pour les messages édités, où `<%EDITDATE_ALL%>` sera remplacé par la date complète de dernière édition et `<%EDITDATE_HOUR%>` par l'heure de dernière édition (uniquement à partir de RespawnIRC 3.1).  
+La 25e ligne représente la couleur du type de sticker sélectionné dans la liste des stickers (uniquement à partir de RespawnIRC 3.1).
 
-Information importante: si le fichier comporte moins de 18 lignes les lignes manquantes seront remplacées par les valeurs par défaut.
+Information importante: si le fichier comporte moins de 25 lignes les lignes manquantes seront remplacées par les valeurs par défaut.
 
 # Polices personnalisées
 
