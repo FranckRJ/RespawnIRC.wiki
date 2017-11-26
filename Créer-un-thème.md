@@ -74,7 +74,7 @@ L'image ci-dessus est obtenue en utilisant la feuille de style suivante :
 		border: 2px solid cyan;
 	}
 
-Veuillez consulter les pages suivantes pour plus d'aide concernant les feuilles de style avec Qt: [http://doc.qt.io/qt-5/stylesheet-syntax.html](http://doc.qt.io/qt-5/stylesheet-syntax.html), [http://doc.qt.io/qt-5/stylesheet-reference.html](http://doc.qt.io/qt-5/stylesheet-reference.html), [http://doc.qt.io/qt-5/stylesheet-examples.html](http://doc.qt.io/qt-5/stylesheet-examples.html).
+Veuillez consulter les pages suivantes pour plus d'aide concernant les feuilles de style avec Qt : [http://doc.qt.io/qt-5/stylesheet-syntax.html](http://doc.qt.io/qt-5/stylesheet-syntax.html), [http://doc.qt.io/qt-5/stylesheet-reference.html](http://doc.qt.io/qt-5/stylesheet-reference.html), [http://doc.qt.io/qt-5/stylesheet-examples.html](http://doc.qt.io/qt-5/stylesheet-examples.html).
 
 # Modèle
 
@@ -106,7 +106,7 @@ Veuillez consulter la page suivante pour plus d'aide concernant les propriétés
 
 ## modelInfo.cfg
 
-Quant au fichier `modelInfo.cfg` il devra contenir celui-ci:
+Quant au fichier `modelInfo.cfg` il devra contenir celui-ci :
 
     <a style="color: black;text-decoration: none" href="quote:<%ID_MESSAGE%>:[<%DATE_MESSAGE%>] <<%PSEUDO_PSEUDO%>>">[C]</a> 
     <a style="color: black;text-decoration: none" href="blacklist:<%PSEUDO_LOWER%>">[B]</a> 
@@ -160,7 +160,7 @@ Quant au fichier `modelInfo.cfg` il devra contenir celui-ci:
 * La 24e ligne représente le texte affiché pour les messages édités, où `<%EDITDATE_ALL%>` sera remplacé par la date complète de dernière édition et `<%EDITDATE_HOUR%>` par l'heure de dernière édition.
 * La 25e ligne représente la couleur du type de sticker sélectionné dans la liste des stickers.
 
-Information importante: si le fichier comporte moins de 25 lignes les lignes manquantes seront remplacées par les valeurs par défaut.
+Information importante : si le fichier comporte moins de 25 lignes les lignes manquantes seront remplacées par les valeurs par défaut.
 
 # Polices personnalisées
 
