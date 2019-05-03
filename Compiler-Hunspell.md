@@ -24,7 +24,7 @@ ATTENTION : selon votre compilateur vous devrez peut-être remplacer le `-llibhu
 
 ## Installation depuis une version téléchargée dans les dépôts
 
-Il vous suffit de modifier les trois dernières lignes du fichier `respawnIrc/respawnIrc.pro`, à savoir : 
+Il vous suffit de modifier ces trois lignes du fichier `respawnIrc/respawnIrc.pro` : 
 
     LIBS += -L$$PWD/../hunspell/lib/ -llibhunspell
     INCLUDEPATH += $$PWD/../hunspell/include
